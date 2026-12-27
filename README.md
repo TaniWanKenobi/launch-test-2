@@ -5,7 +5,7 @@
 
 
 
-> Built in [Breadboard](https://breadboard.hackclub.com), a Hack Club program. This project took ~0.1 hours of work.
+> Built in [Breadboard](https://breadboard.hackclub.com), a Hack Club program. This project took ~0.2 hours of work.
 
 
 
@@ -58,7 +58,7 @@ Build journal entries are kept in [`journals.md`](journals.md).
 
 
 
-*Made in [Breadboard](https://breadboard.hackclub.com) — 0.1h of work*
+*Made in [Breadboard](https://breadboard.hackclub.com) — 0.2h of work*
 
 
 
