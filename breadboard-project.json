@@ -17,7 +17,7 @@
     "group-arduino-uno": [
       {
         "name": "sketch.ino",
-        "content": "// Launch test 2: blink an LED on pin 13 and report over serial\nint count = 0;\n\nvoid setup() {\n  Serial.begin(9600);\n  pinMode(13, OUTPUT);\n  Serial.println(\"Launch test 2 started\");\n  }\n\n  void loop() {\n  digitalWrite(13, HIGH);\n  delay(500);\n  digitalWrite(13, LOW);\n  delay(500);\n  count++;\n  Serial.print(\"blinks: \");\n  Serial.println(count);\n  }"
+        "content": "// Launch test 2: blink an LED on pin 13 and report over serial\nint count = 0; // blinks so far\n\nvoid setup() {\n  Serial.begin(9600);\n  pinMode(13, OUTPUT);\n  Serial.println(\"Launch test 2 started\");\n  }\n\n  void loop() {\n  digitalWrite(13, HIGH);\n  delay(500);\n  digitalWrite(13, LOW);\n  delay(500); // half a second off\n  count++; // one more blink done\n  Serial.print(\"blinks: \");\n  Serial.println(count);\n  }"
       }
     ]
   },
@@ -26,7 +26,7 @@
       "id": "led_red_1798348592732_wk17mbprm",
       "metadataId": "led-red",
       "x": 414,
-      "y": -55,
+      "y": -88,
       "properties": {
         "color": "red"
       }
@@ -71,7 +71,7 @@
         "componentId": "led_red_1798348592732_wk17mbprm",
         "pinName": "A",
         "x": 445,
-        "y": -7
+        "y": -40
       },
       "waypoints": [],
       "color": "#22c55e"
@@ -82,7 +82,7 @@
         "componentId": "led_red_1798348592732_wk17mbprm",
         "pinName": "C",
         "x": 435,
-        "y": -7
+        "y": -40
       },
       "end": {
         "componentId": "arduino-uno",
