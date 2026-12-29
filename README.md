@@ -5,7 +5,7 @@
 
 
 
-> Built in [Breadboard](https://breadboard.hackclub.com), a Hack Club program. This project took ~0.2 hours of work.
+> Built in [Breadboard](https://breadboard.hackclub.com), a Hack Club program. This project took ~0.3 hours of work.
 
 
 
@@ -21,7 +21,7 @@ The circuit is captured in `breadboard-project.json`, and the firmware that runs
 
 ## How To Use It
 
-1. Open the project in the Breadboard simulator. 2. Press Run. 3. Watch the red LED blink twice a second and open Serial to see the blink counter.
+This is only a test of the submit button, not a real project. Press Run in the simulator and the red LED blinks.
 
 
 ## Demo
@@ -58,7 +58,7 @@ Build journal entries are kept in [`journals.md`](journals.md).
 
 
 
-*Made in [Breadboard](https://breadboard.hackclub.com) — 0.2h of work*
+*Made in [Breadboard](https://breadboard.hackclub.com) — 0.3h of work*
 
 
 
