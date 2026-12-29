@@ -1,4 +1,4 @@
-# Launch test 2
+# TEST, please ignore
 
 
 
@@ -11,7 +11,7 @@
 
 ## What It Does
 
-TEST by the Breadboard team, please don't review. A blinking LED on an Arduino Uno.
+TEST by the Breadboard team, please don't review or approve. It uses the editor's starter code to blink an LED on an Arduino Uno, and it exists only to check that submitting works.
 
 
 ## How It Works
